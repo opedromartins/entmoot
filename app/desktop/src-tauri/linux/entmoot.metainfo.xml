@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- What app stores (GNOME Software, the Ubuntu App Center, Discover) show for
+     the .deb: name, summary, description, icon and page. The id matches the
+     .desktop file the Tauri bundler writes (productName), and the icon is the
+     one it installs (the binary's name). -->
+<component type="desktop-application">
+  <id>entmoot</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <name>entmoot</name>
+  <summary>Transcrição de reuniões feita no seu computador</summary>
+  <description>
+    <p>
+      O entmoot transcreve reuniões do Google Meet e do Microsoft Teams com um
+      modelo de fala local (Parakeet v3), alimentado por uma extensão do Firefox
+      que captura o áudio da chamada. Nenhum áudio ou texto sai da máquina.
+    </p>
+    <ul>
+      <li>Transcreve enquanto a reunião acontece, com quem falou.</li>
+      <li>Guarda as legendas do Meet e do Teams ao lado da transcrição.</li>
+      <li>Busca em todas as reuniões e exporta em Markdown.</li>
+      <li>Dita pelo microfone, com o mesmo modelo local.</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">entmoot.desktop</launchable>
+  <icon type="stock">entmoot-desktop</icon>
+  <url type="homepage">https://github.com/opedromartins/entmoot</url>
+  <url type="bugtracker">https://github.com/opedromartins/entmoot/issues</url>
+  <developer id="io.github.opedromartins">
+    <name>Pedro Martins</name>
+  </developer>
+  <categories>
+    <category>Office</category>
+    <category>AudioVideo</category>
+  </categories>
+  <content_rating type="oars-1.1" />
+</component>

@@ -1,0 +1,20 @@
+pub mod asr;
+pub mod attribution;
+pub mod db;
+pub mod dictation;
+pub mod echo;
+pub mod export;
+pub mod gpu;
+pub mod mcp;
+pub mod memory;
+pub mod mic;
+pub mod models;
+pub mod protocol;
+pub mod recorder;
+pub mod server;
+pub mod session;
+pub mod store;
+pub mod vad;
+pub mod webhook;
+
+pub const SAMPLE_RATE: u32 = 16_000;

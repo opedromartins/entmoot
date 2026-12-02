@@ -1,0 +1,21 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "bundle": {
+    "targets": ["deb", "appimage"],
+    "linux": {
+      "deb": {
+        "depends": ["libvulkan1"],
+        "section": "sound",
+        "files": {
+          "/usr/bin/libwebgpu_dawn.so": "target/release/libwebgpu_dawn.so",
+          "/usr/share/metainfo/entmoot.metainfo.xml": "linux/entmoot.metainfo.xml"
+        }
+      },
+      "appimage": {
+        "files": {
+          "usr/bin/libwebgpu_dawn.so": "target/release/libwebgpu_dawn.so"
+        }
+      }
+    }
+  }
+}

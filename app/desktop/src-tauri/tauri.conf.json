@@ -1,0 +1,31 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "entmoot",
+  "version": "0.0.1",
+  "identifier": "entmoot",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://localhost:1420",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      { "title": "entmoot", "width": 1100, "height": 720, "minWidth": 400, "minHeight": 480, "visible": false, "decorations": false }
+    ],
+    "security": { "csp": null }
+  },
+  "bundle": {
+    "active": true,
+    "publisher": "Pedro Martins",
+    "homepage": "https://github.com/opedromartins/entmoot",
+    "category": "Productivity",
+    "shortDescription": "Transcrição de reuniões do Google Meet e do Microsoft Teams feita no seu computador",
+    "longDescription": "O entmoot transcreve reuniões do Google Meet e do Microsoft Teams com um modelo de fala local (Parakeet v3), alimentado por uma extensão do Firefox que captura o áudio da chamada. Guarda a transcrição, quem falou e as legendas da plataforma, busca em todas as reuniões e dita pelo microfone. Nenhum áudio ou texto sai da máquina.",
+    "targets": ["nsis"],
+    "windows": {
+      "nsis": { "installerIcon": "icons/icon.ico", "template": "windows/installer.nsi", "languages": ["PortugueseBR", "English"] }
+    },
+    "icon": ["icons/32x32.png", "icons/128x128.png", "icons/128x128@2x.png", "icons/icon.icns", "icons/icon.ico"]
+  }
+}
